@@ -1,13 +1,8 @@
 #### Service Todo
 
 #####P1
-1.  Path variable in rest
 1.  Dynamic SQL table name
-1.  Table Column size and type
-1.  No StackTrack in error page
-1.  Spring security unit test
 1.  user unit test
-1.  rest test login with charlie
 1.  Spring Data integration
 1.  pagination in user list
     ```java
@@ -143,6 +138,7 @@
 #### UI todo
 
 1. user wrong email error message (depends on server side)
+1. Deploy UI into Same port 
 1. Remove duplication from css
 1. Remove hard coded IP port
 1. Input field validation https://jaredpalmer.com/formik/
