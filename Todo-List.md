@@ -1,8 +1,7 @@
 #### Service Todo
 
 #####P1
-1.  Dynamic SQL table name
-1.  user unit test
+1.  coverage test
 1.  Spring Data integration
 1.  pagination in user list
     ```java
