@@ -56,7 +56,7 @@
     }
     ```
 
-1.  SSO integration
+1.  SSO integration (AWS https://www.infoq.cn/article/IxAQUHSlzSo2QIcRXL9W)
 1.  Reactive support
 1.  Meta Annotaion
     ```java
