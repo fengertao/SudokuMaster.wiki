@@ -1,16 +1,7 @@
 #### Service Todo
 
 #####P1
-1.  coverage test
 1.  Spring Data integration
-1.  pagination in user list
-    ```java
-    @Repository
-    public interface MessageRepository extends PagingAndSortingRepository<Message,Long> {
-        @Query("select m from Message m where m.to.id = ?#{ principal?.id }")
-        Page<Message> findInbox(Pageable pageable);
-    }
-    ```
 1.  Save user grid
 1.  update/delete user grid (with ACL)
 
