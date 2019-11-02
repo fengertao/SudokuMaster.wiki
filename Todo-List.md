@@ -1,21 +1,20 @@
 #### Service Todo
 
 #####P1
+
 1.  Spring Data integration
 1.  Save user grid
 1.  update/delete user grid (with ACL)
 
 #####P2
+
 1.  Multi active profile, for mysql and H2base
 1.  Group Authorize
 1.  Move list of dev tools url into application.properties
 1.  @NotEmpty VS notnull = true
 1.  encrypt password in properties file
-1.  Remove password from return user list
 1.  Set @email validation error to page
-1.  Add username into error msg
 1.  Spring AOP
-1.  Service injected by Autowire
 1.  @CrossOrigin remove hard code IP and port
 1.  Deploy code into Azure or EC2
 1.  Spring MVC
@@ -26,6 +25,7 @@
 1.  coroutine in java
 
 #####P3
+
 1.  Support both stateless REST and httpsession
 1.  decouple Encrypt Algorithe
 1.  AspectJ
@@ -59,6 +59,7 @@
     ```
 
 #####P4
+
 1.  https://www.baeldung.com/spring-boot-testing ; @WebMvcTest vs @SpringBootTest; @TestConfiguration; @DataJpaTest
 1.  http://www.springboottutorial.com/spring-boot-auto-configuration; https://docs.spring.io/spring-boot/docs/current/reference/html/using-boot-auto-configuration.html
 1.  https://docs.spring.io/spring-boot/docs/current/reference/html/howto-database-initialization.html
@@ -82,6 +83,7 @@
         <property name="permissionEvaluator" ref="myPermissionEvaluator"/>
     </bean>
     ```
+
 1.  Referring to Beans in Web Security Expressions
 
     ```java
@@ -107,12 +109,7 @@
                 ...
         );
     ```
-1.  @PreFilter and @PostFilter
-    ```java
-    @PreAuthorize("hasRole('USER')")
-    @PostFilter("hasPermission(filterObject, 'read') or hasPermission(filterObject, 'admin')")
-    public List<Contact> getAll();
-    ```
+
 1.  ACL
 1.  HttpSecurity VS Web Security
     ```java
@@ -128,10 +125,8 @@
 #### UI todo
 
 1. user wrong email error message (depends on server side)
-1. Deploy UI into Same port 
 1. Remove duplication from css
 1. Remove hard coded IP port
-1. Input field validation https://jaredpalmer.com/formik/
 1. Safe logout
 1. webpack
 1. uuid
@@ -165,7 +160,6 @@
 
    You can turn your React app into a [Progressive Web App](https://developers.google.com/web/progressive-web-apps/) by following the steps in [this repository](https://github.com/jeffposnick/create-react-pwa).
 
-1. firebase 下·
 1. github pages
 1. sublime text & Prettier
 1. intellij & Prettier (for markdown etc)
