@@ -1,12 +1,16 @@
-#### Service Todo
+# Todo List
 
-#####P1
+## Service Todo
 
+### P1
+
+1.  Refresh token
+1.  Logout token
 1.  Spring Data integration
 1.  Save user grid
 1.  update/delete user grid (with ACL)
 
-#####P2
+### P2
 
 1.  Multi active profile, for mysql and H2base
 1.  Group Authorize
@@ -24,7 +28,7 @@
 1.  integrate with Amazon Lambda
 1.  coroutine in java
 
-#####P3
+### P3
 
 1.  Support both stateless REST and httpsession
 1.  decouple Encrypt Algorithe
@@ -58,7 +62,7 @@
     public @interface ContactPermission {}
     ```
 
-#####P4
+### P4
 
 1.  https://www.baeldung.com/spring-boot-testing ; @WebMvcTest vs @SpringBootTest; @TestConfiguration; @DataJpaTest
 1.  http://www.springboottutorial.com/spring-boot-auto-configuration; https://docs.spring.io/spring-boot/docs/current/reference/html/using-boot-auto-configuration.html
@@ -122,17 +126,19 @@
     }
     ```
 
-#### UI todo
+## UI todo
+
+### P1
 
 1. user wrong email error message (depends on server side)
 1. Remove duplication from css
 1. Remove hard coded IP port
 1. Safe logout
-1. webpack
-1. uuid
-1. check bind
-1. container and representation module
-1. flux
+
+### P2
+
+### P3
+
 1. react bootstrap
    ```bash
    npm install react-bootstrap --save
@@ -141,8 +147,6 @@
    import 'bootstrap/dist/css/bootstrap-theme.css';
    import { Navbar, Jumbotron, Button } from 'react-bootstrap';
    ```
-1. Jest testing
-1. Jest SNAPSHOT testing
 1. Storebook
    ```
     First, install the following npm package globally:
@@ -160,6 +164,13 @@
 
    You can turn your React app into a [Progressive Web App](https://developers.google.com/web/progressive-web-apps/) by following the steps in [this repository](https://github.com/jeffposnick/create-react-pwa).
 
-1. github pages
+### P4
+
+1. webpack
+1. uuid
+1. container and representation module
+1. flux
+1. Jest testing
+1. Jest SNAPSHOT testing
 1. sublime text & Prettier
 1. intellij & Prettier (for markdown etc)
