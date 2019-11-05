@@ -4,15 +4,12 @@
 
 ### P1
 
-1.  Refresh token
-1.  Logout token
 1.  Spring Data integration
 1.  Save user grid
 1.  update/delete user grid (with ACL)
 
 ### P2
 
-1.  Multi active profile, for mysql and H2base
 1.  Group Authorize
 1.  Move list of dev tools url into application.properties
 1.  @NotEmpty VS notnull = true
@@ -131,9 +128,11 @@
 ### P1
 
 1. user wrong email error message (depends on server side)
-1. Remove duplication from css
 1. Remove hard coded IP port
-1. Safe logout
+1. Manully Sudoku, success validation
+1. CRUD sudoku
+1. CRUD sudoku position
+1. play position
 
 ### P2
 
@@ -174,3 +173,5 @@
 1. Jest SNAPSHOT testing
 1. sublime text & Prettier
 1. intellij & Prettier (for markdown etc)
+1. Refresh token
+1. Logout token
