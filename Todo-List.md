@@ -4,24 +4,22 @@
 
 ### P1
 
+1.  encrypt password in properties file
 1.  Spring Data integration
-1.  Save user grid
 1.  update/delete user grid (with ACL)
 
 ### P2
 
+1.  Deploy code into Azure or EC2
 1.  Group Authorize
 1.  Move list of dev tools url into application.properties
 1.  @NotEmpty VS notnull = true
-1.  encrypt password in properties file
 1.  Set @email validation error to page
 1.  Spring AOP
 1.  @CrossOrigin remove hard code IP and port
-1.  Deploy code into Azure or EC2
 1.  Spring MVC
 1.  Spring EL
 1.  Enable SSL
-1.  Converage test
 1.  integrate with Amazon Lambda
 1.  coroutine in java
 
@@ -128,11 +126,8 @@
 ### P1
 
 1. user wrong email error message (depends on server side)
-1. Remove hard coded IP port
-1. Manully Sudoku, success validation
 1. CRUD sudoku
 1. CRUD sudoku position
-1. play position
 
 ### P2
 
